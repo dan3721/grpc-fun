@@ -1,0 +1,54 @@
+syntax = "proto3";
+
+package orders.v1;
+
+option java_package = "com.example.orders.proto.v1";
+option java_multiple_files = true;
+option java_outer_classname = "OrdersProto";
+
+service OrderService {
+  rpc PlaceOrder(OrderRequest) returns (OrderConfirmation);
+}
+
+message OrderRequest {
+  string customer_id = 1;
+  repeated LineItem items = 2;
+  Address shipping_address = 3;
+}
+
+message LineItem {
+  string sku = 1;
+  string description = 2;
+  int32 quantity = 3;
+  Money unit_price = 4;
+}
+
+message Address {
+  string line1 = 1;
+  string line2 = 2;
+  string city = 3;
+  string region = 4;
+  string postal_code = 5;
+  string country = 6;
+}
+
+message Money {
+  string currency = 1;
+  int64 amount_minor_units = 2;
+}
+
+message OrderConfirmation {
+  string order_id = 1;
+  string customer_id = 2;
+  repeated LineItemTotal line_totals = 3;
+  Money subtotal = 4;
+  Money tax = 5;
+  Money grand_total = 6;
+  string estimated_delivery = 7;
+}
+
+message LineItemTotal {
+  string sku = 1;
+  int32 quantity = 2;
+  Money line_total = 3;
+}

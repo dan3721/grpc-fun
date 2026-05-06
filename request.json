@@ -1,0 +1,21 @@
+{
+    "customerId": "cust-1",
+    "items": [
+        {
+            "sku": "SKU-1",
+            "description": "Widget variant 1 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        }
+    ],
+    "shippingAddress": {
+        "line1": "1 Main St",
+        "city": "Springfield",
+        "region": "IL",
+        "postalCode": "62701",
+        "country": "US"
+    }
+}

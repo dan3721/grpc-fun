@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "order-client"
+version = "0.1.0"
+description = "Small REST + gRPC clients for the orders demo (reused connections, simple timing)."
+authors = ["grpc101"]
+readme = "README.md"
+packages = [{ include = "order_client", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+grpcio = "^1.66"
+protobuf = "^5.27"
+httpx = "^0.28"
+h2 = ">=4.3,<5"
+
+[tool.poetry.group.dev.dependencies]
+grpcio-tools = "^1.66"
+
+[tool.poetry.scripts]
+orderbench-rest = "order_client.rest_bench:main"
+orderbench-grpc = "order_client.grpc_bench:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

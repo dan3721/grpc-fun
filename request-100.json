@@ -1,0 +1,912 @@
+{
+    "customerId": "cust-1",
+    "items": [
+        {
+            "sku": "SKU-1",
+            "description": "Widget variant 1 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-2",
+            "description": "Widget variant 2 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-3",
+            "description": "Widget variant 3 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-4",
+            "description": "Widget variant 4 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-5",
+            "description": "Widget variant 5 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-6",
+            "description": "Widget variant 6 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-7",
+            "description": "Widget variant 7 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-8",
+            "description": "Widget variant 8 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-9",
+            "description": "Widget variant 9 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-10",
+            "description": "Widget variant 10 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-11",
+            "description": "Widget variant 11 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-12",
+            "description": "Widget variant 12 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-13",
+            "description": "Widget variant 13 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-14",
+            "description": "Widget variant 14 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-15",
+            "description": "Widget variant 15 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-16",
+            "description": "Widget variant 16 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-17",
+            "description": "Widget variant 17 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-18",
+            "description": "Widget variant 18 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-19",
+            "description": "Widget variant 19 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-20",
+            "description": "Widget variant 20 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-21",
+            "description": "Widget variant 21 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-22",
+            "description": "Widget variant 22 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-23",
+            "description": "Widget variant 23 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-24",
+            "description": "Widget variant 24 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-25",
+            "description": "Widget variant 25 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-26",
+            "description": "Widget variant 26 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-27",
+            "description": "Widget variant 27 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-28",
+            "description": "Widget variant 28 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-29",
+            "description": "Widget variant 29 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-30",
+            "description": "Widget variant 30 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-31",
+            "description": "Widget variant 31 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-32",
+            "description": "Widget variant 32 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-33",
+            "description": "Widget variant 33 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-34",
+            "description": "Widget variant 34 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-35",
+            "description": "Widget variant 35 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-36",
+            "description": "Widget variant 36 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-37",
+            "description": "Widget variant 37 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-38",
+            "description": "Widget variant 38 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-39",
+            "description": "Widget variant 39 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-40",
+            "description": "Widget variant 40 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-41",
+            "description": "Widget variant 41 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-42",
+            "description": "Widget variant 42 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-43",
+            "description": "Widget variant 43 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-44",
+            "description": "Widget variant 44 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-45",
+            "description": "Widget variant 45 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-46",
+            "description": "Widget variant 46 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-47",
+            "description": "Widget variant 47 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-48",
+            "description": "Widget variant 48 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-49",
+            "description": "Widget variant 49 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-50",
+            "description": "Widget variant 50 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-51",
+            "description": "Widget variant 51 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-52",
+            "description": "Widget variant 52 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-53",
+            "description": "Widget variant 53 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-54",
+            "description": "Widget variant 54 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-55",
+            "description": "Widget variant 55 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-56",
+            "description": "Widget variant 56 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-57",
+            "description": "Widget variant 57 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-58",
+            "description": "Widget variant 58 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-59",
+            "description": "Widget variant 59 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-60",
+            "description": "Widget variant 60 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-61",
+            "description": "Widget variant 61 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-62",
+            "description": "Widget variant 62 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-63",
+            "description": "Widget variant 63 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-64",
+            "description": "Widget variant 64 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-65",
+            "description": "Widget variant 65 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-66",
+            "description": "Widget variant 66 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-67",
+            "description": "Widget variant 67 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-68",
+            "description": "Widget variant 68 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-69",
+            "description": "Widget variant 69 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-70",
+            "description": "Widget variant 70 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-71",
+            "description": "Widget variant 71 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-72",
+            "description": "Widget variant 72 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-73",
+            "description": "Widget variant 73 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-74",
+            "description": "Widget variant 74 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-75",
+            "description": "Widget variant 75 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-76",
+            "description": "Widget variant 76 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-77",
+            "description": "Widget variant 77 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-78",
+            "description": "Widget variant 78 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-79",
+            "description": "Widget variant 79 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-80",
+            "description": "Widget variant 80 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-81",
+            "description": "Widget variant 81 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-82",
+            "description": "Widget variant 82 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-83",
+            "description": "Widget variant 83 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-84",
+            "description": "Widget variant 84 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-85",
+            "description": "Widget variant 85 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-86",
+            "description": "Widget variant 86 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-87",
+            "description": "Widget variant 87 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-88",
+            "description": "Widget variant 88 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-89",
+            "description": "Widget variant 89 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-90",
+            "description": "Widget variant 90 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-91",
+            "description": "Widget variant 91 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-92",
+            "description": "Widget variant 92 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-93",
+            "description": "Widget variant 93 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-94",
+            "description": "Widget variant 94 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-95",
+            "description": "Widget variant 95 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-96",
+            "description": "Widget variant 96 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-97",
+            "description": "Widget variant 97 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-98",
+            "description": "Widget variant 98 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-99",
+            "description": "Widget variant 99 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        },
+        {
+            "sku": "SKU-100",
+            "description": "Widget variant 100 \u2014 line item description",
+            "quantity": 3,
+            "unitPrice": {
+                "currency": "USD",
+                "amountMinorUnits": 1500
+            }
+        }
+    ],
+    "shippingAddress": {
+        "line1": "1 Main St",
+        "city": "Springfield",
+        "region": "IL",
+        "postalCode": "62701",
+        "country": "US"
+    }
+}
