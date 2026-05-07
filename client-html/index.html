@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders REST vs gRPC-Web benchmark</title>
+    <style>
+      :root {
+        font-family: Arial, sans-serif;
+      }
+      body {
+        margin: 0;
+        padding: 24px;
+        background: #f5f7fa;
+      }
+      .container {
+        max-width: 1024px;
+        margin: 0 auto;
+      }
+      .card {
+        background: #fff;
+        border: 1px solid #dde3ea;
+        border-radius: 8px;
+        padding: 16px;
+        margin-bottom: 16px;
+      }
+      h1 {
+        margin-top: 0;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+      }
+      input, textarea, select, button {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px;
+        font-size: 14px;
+      }
+      textarea {
+        min-height: 180px;
+        resize: vertical;
+      }
+      button {
+        cursor: pointer;
+      }
+      pre {
+        margin: 0;
+        padding: 12px;
+        background: #111827;
+        color: #d1d5db;
+        border-radius: 6px;
+        overflow: auto;
+      }
+      .hint {
+        color: #44505f;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>Orders endpoint benchmark</h1>
+        <p class="hint">
+          Measures browser-side timings for REST/JSON and gRPC-Web, including response decode/parse work.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="row">
+          <div>
+            <label for="restUrl">REST URL (POST)</label>
+            <input id="restUrl" type="text" value="http://localhost:8080/api/v1/orders" />
+          </div>
+          <div>
+            <label for="grpcBaseUrl">gRPC-Web base URL (Envoy)</label>
+            <input id="grpcBaseUrl" type="text" value="http://localhost:8081" />
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="iterations">Iterations</label>
+            <input id="iterations" type="number" min="1" value="1" />
+          </div>
+          <div>
+            <label for="concurrency">Concurrency</label>
+            <input id="concurrency" type="number" min="1" value="1" />
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="mode">Mode</label>
+            <select id="mode">
+              <option value="both">REST + gRPC-Web</option>
+              <option value="rest">REST only</option>
+              <option value="grpc">gRPC-Web only</option>
+            </select>
+          </div>
+          <div>
+            <label for="warmup">Warmup calls (per protocol)</label>
+            <input id="warmup" type="number" min="0" value="1" />
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="lineItemCount">Line items per order</label>
+            <input id="lineItemCount" type="number" min="1" value="1" />
+          </div>
+          <div></div>
+        </div>
+        <label for="requestJson">Request payload JSON (REST shape)</label>
+        <textarea id="requestJson"></textarea>
+        <button id="runButton" type="button">Run benchmark</button>
+      </div>
+
+      <div class="card">
+        <h3>Results</h3>
+        <pre id="results">Idle.</pre>
+      </div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

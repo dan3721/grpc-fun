@@ -1,0 +1,26 @@
+{
+  "name": "client-html",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:single": "vite build",
+    "preview": "vite preview",
+    "gen:proto": "protoc --plugin=./node_modules/.bin/protoc-gen-es --es_out ./generated --es_opt target=ts ./proto/orders.proto",
+    "envoy:up": "WSL_HOST_IP=$(hostname -I | awk '{print $1}') docker compose up -d",
+    "envoy:down": "docker compose down"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "^2.6.3",
+    "@connectrpc/connect": "^2.0.2",
+    "@connectrpc/connect-web": "^2.0.2"
+  },
+  "devDependencies": {
+    "@bufbuild/protoc-gen-es": "^2.6.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.0.1"
+  }
+}
